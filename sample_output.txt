@@ -1,0 +1,29 @@
+=====================================
+WINDOWS PERSISTENCE SCANNER
+===========================
+
+[+] Registry Run Keys:
+
+* SecurityAgent.exe
+* updater.exe
+
+[+] Scheduled Tasks:
+
+* UpdateChecker
+* ChromeUpdater
+* SystemHealthMonitor
+
+[+] Startup Folder Items:
+
+* fake_update.lnk
+
+[+] Windows Services:
+
+* svchost.exe (Auto)
+* Defender Service (Auto)
+
+[+] WMI Subscriptions:
+
+* EventFilter detected
+
+Scan Completed.
